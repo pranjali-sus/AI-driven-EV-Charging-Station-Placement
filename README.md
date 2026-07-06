@@ -36,17 +36,17 @@ Features used include:
 
 
 
-\* City
+* City
 
-\* County
+* County
 
-\* Postal Code
+* Postal Code
 
-\* Electric Vehicle Type
+* Electric Vehicle Type
 
-\* Electric Range
+* Electric Range
 
-\* Vehicle Location
+* Vehicle Location
 
 
 
@@ -78,11 +78,11 @@ Features used include:
 
 
 
-\* Data cleaning
+* Data cleaning
 
-\* Missing value handling
+* Missing value handling
 
-\* Feature selection
+* Feature selection
 
 
 
@@ -90,7 +90,7 @@ Features used include:
 
 
 
-\* DBSCAN Clustering
+* DBSCAN Clustering
 
 
 
@@ -114,13 +114,13 @@ The clustering models successfully identified regions with significant EV densit
 
 
 
-\* GIS integration
+* GIS integration
 
-\* Real-time traffic data
+* Real-time traffic data
 
-\* Demand forecasting
+* Demand forecasting
 
-\* Optimization using additional geographic features
+* Optimization using additional geographic features
 
 
 
